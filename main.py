@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Revision: kept the GPS angle but cut the setup so the shared
+# calming-down beat arrives sooner and lands harder.
 """A one-line late excuse, from a different angle than the usual ones.
 
 No traffic, no alarm, no animals: this time the culprit is the GPS and
